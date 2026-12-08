@@ -1,0 +1,12 @@
+# 构建产物
+/server
+/out/
+*.exe
+
+# 本地覆盖的环境变量（.env.dev / .env.prod 是模板，要进仓库）
+.env.local
+.env.*.local
+
+# IDE
+.idea/
+.vscode/
